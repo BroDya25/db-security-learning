@@ -1,0 +1,68 @@
+/* Design tokens extracted from the Figma file (UX-Bohdan-Kopcha, "Prototype" page). */
+:root {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Surfaces & text */
+  --c-bg: #f6f8fc;
+  --c-surface: #ffffff;
+  --c-border: #e3e8f0;
+  --c-ink-strong: #17203b;
+  --c-ink: #202943;
+  --c-ink-muted: #69778f;
+
+  /* Brand & status */
+  --c-brand: #315cfd;
+  --c-brand-tint: #eef3ff;
+  --c-chip: #eff2f8;
+  --c-success: #117a58;
+  --c-success-tint: #e9f8f1;
+  --c-danger: #bd3f46;
+  --c-danger-tint: #fff0f0;
+  --c-warning: #9b681c;
+  --c-warning-tint: #fff8e8;
+
+  /* Practice screen */
+  --c-practice-border: #e5eaf2;
+  --c-practice-eyebrow: #2e62d8;
+  --c-practice-sub: #64748b;
+  --c-practice-lead: #475569;
+  --c-hint-bg: #eff6ff;
+  --c-hint-border: #c9dcff;
+  --c-hint-title: #315daa;
+  --c-hint-text: #334155;
+
+  /* Simple Design System (buttons, selects, notifications) */
+  --sds-brand-bg: #2c2c2c;
+  --sds-brand-text: #f5f5f5;
+  --sds-neutral-bg: #e3e3e3;
+  --sds-neutral-border: #767676;
+  --sds-text-default: #1e1e1e;
+  --sds-subdued-bg: #d9d9d9;
+  --sds-subdued-border: #757575;
+  --sds-subdued-text: #303030;
+  --sds-disabled-bg: #d9d9d9;
+  --sds-disabled-border: #b3b3b3;
+  --sds-disabled-text: #b3b3b3;
+  --sds-input-border: #d9d9d9;
+  --sds-placeholder: #b3b3b3;
+  --sds-option-text: #1e293b;
+  --sds-surface-secondary: #f5f5f5;
+  --sds-danger-bg: #fee9e7;
+  --sds-danger-border: #ec221f;
+  --sds-danger-text: #900b09;
+  --sds-positive-bg: #ebffee;
+  --sds-positive-border: #14ae5c;
+  --sds-positive-text: #02542d;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-popover: 0 1px 4px rgba(12, 12, 13, 0.1), 0 1px 4px rgba(12, 12, 13, 0.05);
+
+  --header-h: 78px;
+  --sidebar-w: 304px;
+  --content-max: 1040px;
+}
